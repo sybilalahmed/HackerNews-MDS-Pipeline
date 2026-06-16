@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+hn_transformations/target/
+hn_transformations/dbt_packages/
+hn_transformations/logs/
+.prefect/
