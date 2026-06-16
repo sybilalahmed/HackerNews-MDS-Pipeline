@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: dbo
+    database: HN_Analytics
+    tables:
+      - name: stg_raw_hn_posts
